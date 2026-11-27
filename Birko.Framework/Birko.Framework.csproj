@@ -110,6 +110,7 @@
   <Import Project="$(BirkoSrc)\Birko.Data.EventSourcing.ElasticSearch\Birko.Data.EventSourcing.ElasticSearch.projitems" Label="Shared" />
   <Import Project="$(BirkoSrc)\Birko.Data.EventSourcing.RavenDB\Birko.Data.EventSourcing.RavenDB.projitems" Label="Shared" />
   <Import Project="$(BirkoSrc)\Birko.Data.EventSourcing.MongoDB\Birko.Data.EventSourcing.MongoDB.projitems" Label="Shared" />
+  <Import Project="$(BirkoSrc)\Birko.Data.EventSourcing.CosmosDB\Birko.Data.EventSourcing.CosmosDB.projitems" Label="Shared" />
 
   <Import Project="$(BirkoSrc)\Birko.Helpers\Birko.Helpers.projitems" Label="Shared" />
 
