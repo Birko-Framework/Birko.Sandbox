@@ -286,7 +286,7 @@
   <Import Project="$(BirkoSrc)\Birko.EventBus.MessageQueue\Birko.EventBus.MessageQueue.projitems" Label="Shared" />
 
   <Import Project="$(BirkoSrc)\Birko.EventBus.Outbox\Birko.EventBus.Outbox.projitems" Label="Shared" />
-  <Import Project="$(BirkoSrc)\Birko.EventBus.Outbox.SQL\Birko.EventBus.Outbox.SQL.projitems" Label="Shared" />
+  <Import Project="$(BirkoSrc)\Birko.EventBus.Outbox.Stores\Birko.EventBus.Outbox.Stores.projitems" Label="Shared" />
 
   <Import Project="$(BirkoSrc)\Birko.EventBus.EventSourcing\Birko.EventBus.EventSourcing.projitems" Label="Shared" />
   <Import Project="$(BirkoSrc)\Birko.EventBus.Tenant\Birko.EventBus.Tenant.projitems" Label="Shared" />
