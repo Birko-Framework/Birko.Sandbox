@@ -348,13 +348,7 @@
   <Import Project="$(BirkoSrc)\Birko.Serialization.Yaml\Birko.Serialization.Yaml.projitems" Label="Shared" />
 
   <Import Project="$(BirkoSrc)\Birko.Workflow\Birko.Workflow.projitems" Label="Shared" />
-  <Import Project="$(BirkoSrc)\Birko.Workflow.SQL\Birko.Workflow.SQL.projitems" Label="Shared" />
-  <Import Project="$(BirkoSrc)\Birko.Workflow.ElasticSearch\Birko.Workflow.ElasticSearch.projitems" Label="Shared" />
-  <Import Project="$(BirkoSrc)\Birko.Workflow.MongoDB\Birko.Workflow.MongoDB.projitems" Label="Shared" />
-  <Import Project="$(BirkoSrc)\Birko.Workflow.RavenDB\Birko.Workflow.RavenDB.projitems" Label="Shared" />
-  <Import Project="$(BirkoSrc)\Birko.Workflow.JSON\Birko.Workflow.JSON.projitems" Label="Shared" />
-  <Import Project="$(BirkoSrc)\Birko.Workflow.CosmosDB\Birko.Workflow.CosmosDB.projitems" Label="Shared" />
-  <Import Project="$(BirkoSrc)\Birko.Workflow.XML\Birko.Workflow.XML.projitems" Label="Shared" />
+  <Import Project="$(BirkoSrc)\Birko.Workflow.Stores\Birko.Workflow.Stores.projitems" Label="Shared" />
 
   <Import Project="$(BirkoSrc)\Birko.AI.Contracts\Birko.AI.Contracts.projitems" Label="Shared" />
   <Import Project="$(BirkoSrc)\Birko.AI\Birko.AI.projitems" Label="Shared" />
