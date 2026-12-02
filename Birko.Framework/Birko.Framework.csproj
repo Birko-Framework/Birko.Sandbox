@@ -310,6 +310,8 @@
 
   <Import Project="$(BirkoSrc)\Birko.Telemetry.OpenTelemetry\Birko.Telemetry.OpenTelemetry.projitems" Label="Shared" />
 
+  <Import Project="$(BirkoSrc)\Birko.Logging.File\Birko.Logging.File.projitems" Label="Shared" />
+
   <Import Project="$(BirkoSrc)\Birko.Security.BCrypt\Birko.Security.BCrypt.projitems" Label="Shared" />
 
   <Import Project="$(BirkoSrc)\Birko.Security.Vault\Birko.Security.Vault.projitems" Label="Shared" />
