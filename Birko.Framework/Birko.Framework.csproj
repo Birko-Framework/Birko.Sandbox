@@ -301,6 +301,8 @@
 
   <Import Project="$(BirkoSrc)\Birko.Telemetry\Birko.Telemetry.projitems" Label="Shared" />
 
+  <Import Project="$(BirkoSrc)\Birko.Telemetry.AspNetCore\Birko.Telemetry.AspNetCore.projitems" Label="Shared" />
+
   <Import Project="$(BirkoSrc)\Birko.Telemetry.OpenTelemetry\Birko.Telemetry.OpenTelemetry.projitems" Label="Shared" />
 
   <Import Project="$(BirkoSrc)\Birko.Logging.File\Birko.Logging.File.projitems" Label="Shared" />
