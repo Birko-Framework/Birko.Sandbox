@@ -336,6 +336,7 @@
   <!-- Birko.Time.Abstractions is transitively imported via Birko.Time.projitems -->
 
   <Import Project="$(BirkoSrc)\Birko.CQRS\Birko.CQRS.projitems" Label="Shared" />
+  <Import Project="$(BirkoSrc)\Birko.CQRS.EventSourcing\Birko.CQRS.EventSourcing.projitems" Label="Shared" />
 
   <Import Project="$(BirkoSrc)\Birko.Serialization\Birko.Serialization.projitems" Label="Shared" />
   <Import Project="$(BirkoSrc)\Birko.Serialization.Newtonsoft\Birko.Serialization.Newtonsoft.projitems" Label="Shared" />
