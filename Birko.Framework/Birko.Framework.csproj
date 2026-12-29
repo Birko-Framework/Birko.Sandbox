@@ -310,6 +310,7 @@
   <Import Project="$(BirkoSrc)\Birko.Security.BCrypt\Birko.Security.BCrypt.projitems" Label="Shared" />
 
   <Import Project="$(BirkoSrc)\Birko.Security.Vault\Birko.Security.Vault.projitems" Label="Shared" />
+  <Import Project="$(BirkoSrc)\Birko.Security.Desktop\Birko.Security.Desktop.projitems" Label="Shared" />
 
   <Import Project="$(BirkoSrc)\Birko.Security.Vault.Configuration\Birko.Security.Vault.Configuration.projitems" Label="Shared" />
 
